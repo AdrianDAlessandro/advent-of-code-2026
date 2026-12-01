@@ -1,5 +1,5 @@
 module AdventOfCode2026
 
-# Write your package code here.
+include("functions.jl")
 
 end
