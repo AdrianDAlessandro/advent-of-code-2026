@@ -1,6 +1,6 @@
-using YourPackageName
+using AdventOfCode2026
 using Test
 
-@testset "YourPackageName.jl" begin
+@testset "AdventOfCode2026.jl" begin
     # Write your tests here.
 end
