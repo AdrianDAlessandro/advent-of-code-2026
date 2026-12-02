@@ -12,6 +12,8 @@ println(" - Part 2: ", day1_part2)
 
 # Day 2
 day2_part1 = calculate_distance(readline("data/day2.txt"))
+day2_part2 = longest_possible_distance(readline("data/day2.txt"))
 
 println("## Day 2")
 println(" - Part 1: ", day2_part1)
+println(" - Part 1: ", day2_part2)

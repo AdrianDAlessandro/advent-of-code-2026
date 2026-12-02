@@ -1,5 +1,7 @@
+WAYPOINTS_PATTERN = "oygbvr"
+
 function distance_to_next_waypoint(current::Char, next::Char)::Int64
-    waypoints = "roygbvroygbv"
+    waypoints = string(WAYPOINTS_PATTERN, WAYPOINTS_PATTERN)
     current_i = findfirst(current, waypoints)
     next_i = findnext(next, waypoints, current_i + 1)
 
@@ -17,4 +19,14 @@ function calculate_distance(program)
     return total
 end
 
+function rearrange_program(program)
+    return sort(collect(program), by=x->findfirst(x, WAYPOINTS_PATTERN), rev=true)
+end
+
+function longest_possible_distance(program)
+    rearranged = rearrange_program(program)
+    return calculate_distance(rearranged)
+end
+
 export calculate_distance
+export longest_possible_distance

@@ -13,4 +13,8 @@ data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
     @test AdventOfCode2026.calculate_distance("roygbv") == 11
     @test AdventOfCode2026.calculate_distance("vbgyor") == 30
     @test AdventOfCode2026.calculate_distance("vvvvvv") == 35
+    @test AdventOfCode2026.longest_possible_distance("rybryb") == 32
+    @test AdventOfCode2026.longest_possible_distance("vrvbvg") == 33
+    @test AdventOfCode2026.longest_possible_distance("groovyyoyo") == 55
+    @test AdventOfCode2026.longest_possible_distance("roygbvroygbvroygbv") == 103
 end
