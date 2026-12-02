@@ -1,7 +1,16 @@
 using AdventOfCode2026
 using Test
 
+data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
+
 @testset "AdventOfCode2026.jl" begin
-    @test AdventOfCode2026.product_of_three_most_common_ids(joinpath(pkgdir(AdventOfCode2026), "test/data/day1.csv")) == 186276
-    @test AdventOfCode2026.product_of_three_least_common_ids(joinpath(pkgdir(AdventOfCode2026), "test/data/day1.csv")) == 193050
+    # Day 1 tests
+    @test AdventOfCode2026.product_of_three_most_common_ids(joinpath(data_dir, "day1.txt")) == 186276
+    @test AdventOfCode2026.product_of_three_least_common_ids(joinpath(data_dir, "day1.txt")) == 193050
+
+    # Day 2 tests
+    @test AdventOfCode2026.calculate_distance("obbvb") == 16
+    @test AdventOfCode2026.calculate_distance("roygbv") == 11
+    @test AdventOfCode2026.calculate_distance("vbgyor") == 30
+    @test AdventOfCode2026.calculate_distance("vvvvvv") == 35
 end
