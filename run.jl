@@ -17,3 +17,9 @@ day2_part2 = longest_possible_distance(readline("data/day2.txt"))
 println("## Day 2")
 println(" - Part 1: ", day2_part1)
 println(" - Part 1: ", day2_part2)
+
+# Day 3
+day3_part1 = count_squares("data/day3.txt")
+
+println("## Day 3")
+println(" - Part 1: ", day3_part1)

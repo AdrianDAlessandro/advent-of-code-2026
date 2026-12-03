@@ -17,4 +17,16 @@ data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
     @test AdventOfCode2026.longest_possible_distance("vrvbvg") == 33
     @test AdventOfCode2026.longest_possible_distance("groovyyoyo") == 55
     @test AdventOfCode2026.longest_possible_distance("roygbvroygbvroygbv") == 103
+
+    # Day 3 tests
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_1.txt")) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_2.txt")) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_3.txt")) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_4.txt")) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_two_1.txt")) == 2
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_two_2.txt")) == 2
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_two_3.txt")) == 2
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_two_4.txt")) == 2
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_five.txt")) == 5
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_thirty.txt")) == 30
 end
