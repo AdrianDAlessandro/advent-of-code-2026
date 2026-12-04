@@ -46,4 +46,6 @@ data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
     @test AdventOfCode2026.smallest_possible_instruction("??bg?v??") == "rvbg"
     @test AdventOfCode2026.smallest_possible_instruction("??b?????") == "b"
     @test AdventOfCode2026.smallest_possible_instruction("???") == "r"
+    @test AdventOfCode2026.total_required_instructions(joinpath(data_dir, "day4_2.txt"), true) == 16
+
 end

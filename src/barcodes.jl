@@ -27,8 +27,11 @@ function smallest_possible_instruction(line)
     error("Could not find an instruction for the barcode")
 end
 
-function total_required_instructions(filename)
+function total_required_instructions(filename, part2=false)
     barcode_lines = readlines(filename)
+    if part2
+        barcode_lines = [join(barcode_lines)]
+    end
 
     total = 0
     for line in barcode_lines

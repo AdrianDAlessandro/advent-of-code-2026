@@ -28,6 +28,8 @@ println(" - Part 2: ", day3_part2)
 
 # Day 4
 day4_part1 = total_required_instructions("data/day4.txt")
+day4_part2 = total_required_instructions("data/day4.txt", true)
 
 println("## Day 4")
 println(" - Part 1: ", day4_part1)
+println(" - Part 2: ", day4_part2)
