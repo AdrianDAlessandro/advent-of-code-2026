@@ -29,4 +29,12 @@ data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
     @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_two_4.txt")) == 2
     @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_five.txt")) == 5
     @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_thirty.txt")) == 30
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_1.txt"), false) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_5.txt"), false) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_6.txt"), false) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_7.txt"), false) == 1
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_six_1.txt"), false) == 6
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_six_2.txt"), false) == 6
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_4.txt"), false) == 5
+    @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_196.txt"), false) == 196
 end
