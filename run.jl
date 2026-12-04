@@ -25,3 +25,9 @@ day3_part2 = count_squares("data/day3.txt", false)
 println("## Day 3")
 println(" - Part 1: ", day3_part1)
 println(" - Part 2: ", day3_part2)
+
+# Day 4
+day4_part1 = total_required_instructions("data/day4.txt")
+
+println("## Day 4")
+println(" - Part 1: ", day4_part1)

@@ -37,4 +37,13 @@ data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
     @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_six_2.txt"), false) == 6
     @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_one_4.txt"), false) == 5
     @test AdventOfCode2026.count_squares(joinpath(data_dir, "day3_196.txt"), false) == 196
+
+    # Day 4 tests
+    @test AdventOfCode2026.total_required_instructions(joinpath(data_dir, "day4.txt")) == 16
+    @test AdventOfCode2026.smallest_possible_instruction("rgbrgbrgbr") == "rgb"
+    @test AdventOfCode2026.smallest_possible_instruction("?rv") == "vr"
+    @test AdventOfCode2026.smallest_possible_instruction("o??v???y") == "oryvr"
+    @test AdventOfCode2026.smallest_possible_instruction("??bg?v??") == "rvbg"
+    @test AdventOfCode2026.smallest_possible_instruction("??b?????") == "b"
+    @test AdventOfCode2026.smallest_possible_instruction("???") == "r"
 end
