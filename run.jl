@@ -33,3 +33,9 @@ day4_part2 = total_required_instructions("data/day4.txt", true)
 println("## Day 4")
 println(" - Part 1: ", day4_part1)
 println(" - Part 2: ", day4_part2)
+
+# Day 5
+day5_part1 = sum_all_possible_numbers(readline("data/day5.txt"))
+
+println("## Day 5")
+println(" - Part 1: ", day5_part1)

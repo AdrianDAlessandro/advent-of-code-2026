@@ -48,4 +48,6 @@ data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
     @test AdventOfCode2026.smallest_possible_instruction("???") == "r"
     @test AdventOfCode2026.total_required_instructions(joinpath(data_dir, "day4_2.txt"), true) == 16
 
+    # Day 5 tests
+    @test AdventOfCode2026.sum_all_possible_numbers("[9] [*9] [/2] [1->9] [oct] [bksp]") == 4268
 end
