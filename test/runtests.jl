@@ -50,4 +50,5 @@ data_dir = joinpath(pkgdir(AdventOfCode2026), "test/data/")
 
     # Day 5 tests
     @test AdventOfCode2026.sum_all_possible_numbers("[9] [*9] [/2] [1->9] [oct] [bksp]") == 4268
+    @test AdventOfCode2026.sum_all_possible_numbers("[9] [*9] [/2] [1->9] [oct] [bksp]", false) == 35332647
 end

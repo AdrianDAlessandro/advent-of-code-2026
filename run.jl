@@ -36,6 +36,8 @@ println(" - Part 2: ", day4_part2)
 
 # Day 5
 day5_part1 = sum_all_possible_numbers(readline("data/day5.txt"))
+day5_part2 = sum_all_possible_numbers(readline("data/day5.txt"), false)
 
 println("## Day 5")
 println(" - Part 1: ", day5_part1)
+println(" - Part 1: ", day5_part2)
